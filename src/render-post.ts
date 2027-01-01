@@ -34,15 +34,15 @@ export function renderPost(post: BlogPost, meta: SiteMeta): string {
     author: {
       "@type": "Organization",
       name: post.author,
-      url: "https://radioindex.org",
+      url: "https://www.radioindex.org",
     },
     publisher: {
       "@type": "Organization",
       name: "The Archive of American Radio",
-      url: "https://radioindex.org",
+      url: "https://www.radioindex.org",
       logo: {
         "@type": "ImageObject",
-        url: "https://radioindex.org/assets/radio-index-512.png",
+        url: "https://www.radioindex.org/assets/radio-index-512.png",
       },
     },
     mainEntityOfPage: {

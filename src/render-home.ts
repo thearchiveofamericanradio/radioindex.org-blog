@@ -4,19 +4,8 @@ import { renderLayout } from "./render-layout";
 export function renderHome(posts: BlogPost[], meta: SiteMeta): string {
   const postItems = posts
     .map(
-      (p) => `
-    <a href="/posts/${p.slug}" class="entry-card">
-      <div class="entry-meta">
-        <time datetime="${p.date}">${p.date}</time>
-        <span>·</span>
-        <span>${p.readingTimeMinutes} min read</span>
-      </div>
-      <h2 class="entry-title">${p.title}</h2>
-      <p class="entry-excerpt">${p.excerpt}</p>
-      <div class="entry-tags">
-        ${p.tags.map((t) => `<span class="tag">${t}</span>`).join("")}
-      </div>
-    </a>`
+      (p) =>
+        `<a href="/posts/${p.slug}" class="entry-card"><div class="entry-meta"><time datetime="${p.date}">${p.date}</time><span>·</span><span>${p.readingTimeMinutes} min read</span></div><h2 class="entry-title">${p.title}</h2><p class="entry-excerpt">${p.excerpt}</p><div class="entry-tags">${p.tags.map((t) => `<span class="tag">${t}</span>`).join("")}</div></a>`
     )
     .join("\n");
 
@@ -35,8 +24,8 @@ export function renderHome(posts: BlogPost[], meta: SiteMeta): string {
     "@type": "Blog",
     name: meta.title,
     description: meta.description,
-    url: meta.url,
-    blogPost: posts.map((p) => ({
+    url: `${meta.url}/`,
+    blogPost: posts.slice(0, 10).map((p) => ({
       "@type": "BlogPosting",
       headline: p.title,
       description: p.excerpt,
@@ -48,7 +37,7 @@ export function renderHome(posts: BlogPost[], meta: SiteMeta): string {
   return renderLayout({
     title: meta.title,
     description: meta.description,
-    canonical: meta.url,
+    canonical: `${meta.url}/`,
     content: body,
     meta,
     jsonLd,

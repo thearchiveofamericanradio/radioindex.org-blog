@@ -95,7 +95,7 @@ export function renderPaper(post: BlogPost, meta: SiteMeta): string {
       Stuff hasn't been dated on many sites for decades. This doesn't exist in books — we
       have periodicals and newspaper highlights and newspaper listings. Those listings are
       held against each broadcast record at
-      <a href="https://radioindex.org">radioindex.org</a>.
+      <a href="https://www.radioindex.org">radioindex.org</a>.
     </aside>
 
     ${hasOwnAbstract(post) ? "" : `<section class="paper-abstract">
@@ -118,7 +118,7 @@ export function renderPaper(post: BlogPost, meta: SiteMeta): string {
         Evidence for the broadcasts described above is published per record in the archive
         catalogue, where each dated broadcast carries its attesting newspaper radio logs and
         trade-periodical listings as page facsimiles. Consult
-        <a href="https://radioindex.org">radioindex.org</a> for the record corresponding to
+        <a href="https://www.radioindex.org">radioindex.org</a> for the record corresponding to
         each broadcast named in this report.
       </p>
       <p class="paper-raw">
@@ -128,7 +128,7 @@ export function renderPaper(post: BlogPost, meta: SiteMeta): string {
   </article>
 
   <footer class="paper-foot">
-    <p>&copy; 2026 <a href="https://radioindex.org">The Archive of American Radio, Inc.</a></p>
+    <p>&copy; 2026 <a href="https://www.radioindex.org">The Archive of American Radio, Inc.</a></p>
   </footer>
 </body>
 </html>`;

@@ -75,7 +75,8 @@ main { flex: 1; margin-bottom: 64px; }
 .tag { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 500; background: var(--color-canvas-default); color: var(--color-fg-muted); padding: 1px 7px; border-radius: 4px; border: 1px solid var(--color-border-default); }
 
 /* GitHub-Flavored Markdown Body (.markdown-body) */
-.markdown-body { font-size: 16px; line-height: 1.6; color: var(--color-fg-default); }
+.entry-page-title { overflow-wrap: break-word; }
+.markdown-body { font-size: 16px; line-height: 1.6; color: var(--color-fg-default); overflow-wrap: break-word; }
 .markdown-body h1, .markdown-body h2, .markdown-body h3, .markdown-body h4 { margin-top: 28px; margin-bottom: 16px; font-weight: 600; line-height: 1.25; color: var(--color-fg-default); }
 .markdown-body h1 { font-size: 2rem; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); margin-top: 0; }
 .markdown-body h2 { font-size: 1.5rem; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); }
@@ -90,7 +91,7 @@ main { flex: 1; margin-bottom: 64px; }
 .markdown-body code { padding: 0.2em 0.4em; margin: 0; font-size: 85%; white-space: break-spaces; background-color: var(--color-canvas-subtle); border-radius: 6px; font-family: var(--font-mono); }
 .markdown-body pre { padding: 16px; overflow: auto; font-size: 85%; line-height: 1.45; background-color: var(--color-canvas-subtle); border-radius: 6px; margin-bottom: 16px; border: 1px solid var(--color-border-default); }
 .markdown-body pre code { padding: 0; margin: 0; font-size: 100%; word-break: normal; white-space: pre; background: transparent; border: 0; }
-.markdown-body table { width: 100%; border-collapse: collapse; margin-bottom: 16px; }
+.markdown-body table { display: block; width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border-collapse: collapse; margin-bottom: 16px; }
 .markdown-body th, .markdown-body td { padding: 6px 13px; border: 1px solid var(--color-border-default); font-size: 0.92rem; }
 .markdown-body th { font-weight: 600; background-color: var(--color-canvas-subtle); }
 .markdown-body tr:nth-child(2n) { background-color: var(--color-canvas-subtle); }
