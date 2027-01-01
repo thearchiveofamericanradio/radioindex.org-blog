@@ -116,7 +116,7 @@ function generateRss(posts: BlogPost[], meta: SiteMeta): string {
 function generateSitemap(posts: BlogPost[], meta: SiteMeta): string {
   const urls = [
     `  <url>
-    <loc>${meta.url}</loc>
+    <loc>${meta.url}/</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>`,
